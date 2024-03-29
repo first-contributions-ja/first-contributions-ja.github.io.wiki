@@ -1,1 +1,2 @@
-Welcome to the first-contributions-ja.github.io wiki!
+## コントリビューター向け
+- [[コーディング規約]]
